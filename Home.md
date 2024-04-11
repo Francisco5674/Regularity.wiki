@@ -1,1 +1,39 @@
 Welcome to the Regularity wiki!
+| Country ISO |                                                                        Details                                                                       |         Data provider question         |
+|:-----------:|:----------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------------------:|
+| AR          |                                                    Repeated firms because of type in shopcode.csv                                                    |                                        |
+| AT          |                                                               No firms, no shopcode.csv                                                              | is it supposed to have a shopcode.csv? |
+| BE          |                                          Barcode instead of Product_code and Banner_name instead of Shopcode                                         |                                        |
+| BO          |                                                         The current algorithm works just fine                                                        |                                        |
+| BR          |                                                         The current algorithm works just fine                                                        |                                        |
+| CAM         |                                                         The current algorithm works just fine                                                        |                                        |
+| CL          |                                                         The current algorithm works just fine                                                        |                                        |
+| CN          |                                                       Category_number instead of Category_code                                                       |                                        |
+| CO          |                                                         The current algorithm works just fine                                                        |                                        |
+| CZ          |                                                                Empty (No data at all)                                                                |     Arthur already added a question    |
+| DE          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| DK          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| EC          |                                                         The current algorithm works just fine                                                        |                                        |
+| ES          |                                                No category unique identifier, at least at first sight                                                |                                        |
+| FR          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| HU          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| ID          |                                                         The current algorithm works just fine                                                        |                                        |
+| IE          |                                                    Repeated firms because of years in shopcode.csv                                                   |                                        |
+| IN          |                                                                    No panelist.csv                                                                   | is it supposed to have a panelist.csv? |
+| IT          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| SA          |                                                        Category_name instead of Category_code                                                        |                                        |
+| MX          |                                                         The current algorithm works just fine                                                        |                                        |
+| NL          | purchase.csv are called purchase_promo.csv, Barcode instead of Product_code, Banner_name instead of shopcode, Category_name instead of Category_code |                                        |
+| PE          |                                                         The current algorithm works just fine                                                        |                                        |
+| PL          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| PT          |                                                        Category_name instead of Category_code                                                        |                                        |
+| RO          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| RU          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| SE          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| SK          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| TH          |                                                        Category_name instead of Category_code                                                        |                                        |
+| TR          |                                      Barcode instead of Product_code and Category_name instead of Category_code                                      |                                        |
+| TW          |                                                        Category_name instead of Category_code                                                        |                                        |
+| UK          |                                    Weird case, category_names could be NA, Product_codes can be points or numbers                                    |                                        |
+| USA         |                                                        Category_name instead of Category_code                                                        |                                        |
+| VN          |                                                        Category_name instead of Category_code                                                        |                                        |
